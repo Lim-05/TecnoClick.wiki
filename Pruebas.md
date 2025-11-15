@@ -6,7 +6,8 @@
 
 **Para ejecutar las pruebas del frontend:**
 
-> cd frontend
+> cd Frontend
+
 > npm test
 
 ### **Tipos de pruebas: **
