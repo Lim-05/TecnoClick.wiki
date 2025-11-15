@@ -16,10 +16,12 @@
 > cd TecnoClick
 
 2. **Instalar dependencias del backend (Node.js)**
+> ```bash
 > cd backend
 > npm install
 
 3. **Instalar dependencias del frontend (React)**
+> ```bash
 > cd Frontend
 > npm install
 
@@ -49,11 +51,13 @@ En /backend crear un archivo .env:
 
 6.1. **Backend (Node.js + MVC):**
 
+> ```bash
 > cd backend
 > npm run dev
 
 6.2. **Frontend (React)**
 
+> ```bash
 > cd Frontend
 > npm run dev
 
