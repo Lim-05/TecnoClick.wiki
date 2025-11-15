@@ -46,10 +46,10 @@ En /backend crear un archivo .env:
 > PORT=3000
 
 6. **Ejecutar la aplicación**
-**Backend (Node.js + MVC):**
+6.1. **Backend (Node.js + MVC):**
 > cd backend
 > npm run dev
-**Frontend (React)**
+6.2. **Frontend (React)**
 > cd Frontend
 > npm run dev
 
