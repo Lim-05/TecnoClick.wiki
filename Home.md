@@ -1,5 +1,5 @@
 > ## Titulo
-> ## TecnoClick
+> ## **TecnoClick**
 
 > ## Descripción
 > # TecnoClick es un e-commerce diseñado para la venta de material academico, accesorios personalizados de la universidad, libros, etc. El proyecto está orientado a estudiantes, profesores y personal administrativo que buscan adquirir artículos oficiales de manera fácil y rápida.
