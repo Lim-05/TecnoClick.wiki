@@ -5,9 +5,8 @@
 > npm test
 
 **Para ejecutar las pruebas del frontend:**
-
+> ```bash
 > cd Frontend
-
 > npm test
 
 ### **Tipos de pruebas: **
