@@ -34,17 +34,22 @@ Crear las tablas necesarias:
 5. **Configurar variables de entorno**
 En /backend crear un archivo .env:
 > DB_HOST=localhost
+
 > DB_PORT=5432
+
 > DB_USER=postgres
+
 > DB_PASSWORD=Tu_Password
+
 > DB_NAME=TecnoClick
+
 > PORT=3000
 
 6. **Ejecutar la aplicación**
-Backend (Node.js + MVC):
+**Backend (Node.js + MVC):**
 > cd backend
 > npm run dev
-Frontend (React)
+**Frontend (React)**
 > cd Frontend
 > npm run dev
 
