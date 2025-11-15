@@ -1,12 +1,12 @@
 ### **Requisitos previos: **
 * Windows con WSL2 habilitado
 * Distribución Ubuntu (WSL)
-_* Node.js v18 o superior_
-_* npm (incluido con Node)_
-_* React (CRA o Vite según su implementación)_
-_* PostgreSQL instalado en Windows o WSL_
-_* PgAdmin para administración de la base de datos_
-_* Editor recomendado: VS Code_
+* Node.js v18 o superior
+* npm (incluido con Node)
+* React (CRA o Vite según su implementación)
+* PostgreSQL instalado en Windows o WSL
+* PgAdmin para administración de la base de datos
+* Editor recomendado: VS Code
 
 
 ### **Guía paso a paso: **
