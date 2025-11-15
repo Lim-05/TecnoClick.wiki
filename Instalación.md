@@ -38,7 +38,6 @@ En /backend crear un archivo .env:
 > DB_USER=postgres
 > DB_PASSWORD=Tu_Password
 > DB_NAME=TecnoClick
-> # Configuración del servidor
 > PORT=3000
 
 6. **Ejecutar la aplicación**
@@ -46,8 +45,8 @@ Backend (Node.js + MVC):
 > cd backend
 > npm run dev
 Frontend (React)
-cd Frontend
-npm run dev
+> cd Frontend
+> npm run dev
 
 7. **Acceso a la aplicación:**
 Local:   http://localhost:5173/
