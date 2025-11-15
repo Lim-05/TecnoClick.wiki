@@ -46,6 +46,7 @@ En /backend crear un archivo .env:
 > PORT=3000
 
 6. **Ejecutar la aplicación**
+
 6.1. **Backend (Node.js + MVC):**
 
 > cd backend
