@@ -1,6 +1,6 @@
 ### **Requisitos previos: **
-_* Windows con WSL2 habilitado_
-_* Distribución Ubuntu (WSL)_
+* Windows con WSL2 habilitado
+* Distribución Ubuntu (WSL)
 _* Node.js v18 o superior_
 _* npm (incluido con Node)_
 _* React (CRA o Vite según su implementación)_
