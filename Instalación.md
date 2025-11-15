@@ -47,9 +47,12 @@ En /backend crear un archivo .env:
 
 6. **Ejecutar la aplicación**
 6.1. **Backend (Node.js + MVC):**
+
 > cd backend
 > npm run dev
+
 6.2. **Frontend (React)**
+
 > cd Frontend
 > npm run dev
 
