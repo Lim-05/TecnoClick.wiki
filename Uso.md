@@ -11,3 +11,5 @@ Flujo básico para mejor entendimiento de la pagina:
 En la parte administrativa, los usuarios con rol autorizado pueden modificar stock o desactivar artículos que ya no estén disponibles al igual que finalizar el pago en efectivo de una copra, también podrán llevar registro de las compras por tarjeta y efectivo.
 
 Ejemplos de APIs usadas en el proyecto:
+<img width="671" height="360" alt="image" src="https://github.com/user-attachments/assets/b012c6e7-9dcd-4c26-8a40-1c5412e743b7" />
+
